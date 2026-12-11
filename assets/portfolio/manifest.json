@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "repo": "EceProject",
+  "updatedAt": "2026-12-11T18:20:05Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "fire_tracking_demo_01.mp4",
+      "poster": "fire_tracking_demo_01.poster.webp",
+      "title": "Embedded Vision Fire Detection & Tracking Demo",
+      "width": 1280,
+      "height": 720,
+      "duration": 36.83,
+      "hasAudio": true
+    },
+    {
+      "type": "video",
+      "src": "fire_tracking_demo_02.mp4",
+      "poster": "fire_tracking_demo_02.poster.webp",
+      "title": "Real-Time Flame Tracking Test Sequence",
+      "width": 480,
+      "height": 270,
+      "duration": 15.85,
+      "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "fire_tracking_frame_01.webp",
+      "title": "Fire Tracking Vision Pipeline Snapshot",
+      "width": 640,
+      "height": 480
+    }
+  ]
+}

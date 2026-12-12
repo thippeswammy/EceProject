@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repo": "EceProject",
-  "updatedAt": "2026-12-11T18:20:05Z",
+  "updatedAt": "2026-12-12T17:17:48Z",
   "items": [
     {
       "type": "video",
@@ -29,6 +29,14 @@
       "title": "Fire Tracking Vision Pipeline Snapshot",
       "width": 640,
       "height": 480
+    },
+    {
+      "type": "image",
+      "src": "stereo_depth_calibration.webp",
+      "title": "Stereo Camera Depth Calibration \u2014 Disparity Triangulation (30 cm & 50 cm)",
+      "width": 1185,
+      "height": 871,
+      "fit": "contain"
     }
   ]
 }

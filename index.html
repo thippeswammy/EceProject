@@ -253,7 +253,7 @@
 
 <header class="top">
   <a class="brand" href="https://thippeswammy.github.io/"><img src="https://avatars.githubusercontent.com/u/73697198?v=4" alt=""><span class="t">Thippeswamy K S</span><span class="sep">/</span><span class="repo">EceProject</span></a>
-  <nav class="links" aria-label="Sections"><a href="#overview">Overview</a><a href="#media">Fire pictures</a><a href="#projects">Projects</a><a href="#flow">How it works</a><a href="#stereo">Stereo</a><a href="#quickstart">Quick start</a><a href="#related">Related</a><a class="cta-nav" href="https://thippeswammy.github.io/">Portfolio</a></nav>
+  <nav class="links" aria-label="Sections"><a href="#overview">Overview</a><a href="#media">Fire pictures</a><a href="#projects">Projects</a><a href="#flow">How it works</a><a href="#quickstart">Quick start</a><a href="#related">Related</a><a class="cta-nav" href="https://thippeswammy.github.io/">Portfolio</a></nav>
 </header>
 
 <main>
@@ -274,7 +274,7 @@
 <section class="part" id="overview">
   <div class="wrap">
     <div class="part-head reveal"><div class="part-num">01</div><div><div class="kicker">Overview</div><h2>See something, then send a command</h2></div></div>
-    <div class="reveal"><p class="lead">This repository is a set of small computer vision projects written in Python. Each project under <code>Arduino Uno/</code> has a <code>python/</code> side that runs the vision on a PC and an <code>arduino/</code> side, a short sketch that receives commands over USB serial. The projects cover face tracking with pan and tilt servos, fire detection with a colour mask and with a YOLOv8 model, and LED control from a finger count.</p><p class="lead">The repository also keeps earlier fire-detection prototypes in <code>Test1/</code> and <code>Test3/</code>, and an experiment script in <code>StereoCamera/</code> that is not connected to the Arduino projects.</p>
+    <div class="reveal"><p class="lead">This repository is a set of small computer vision projects written in Python. Each project under <code>Arduino Uno/</code> has a <code>python/</code> side that runs the vision on a PC and an <code>arduino/</code> side, a short sketch that receives commands over USB serial. The projects cover face tracking with pan and tilt servos, fire detection with a colour mask and with a YOLOv8 model, and LED control from a finger count.</p><p class="lead">The repository also keeps earlier fire-detection prototypes in <code>Test1/</code> and <code>Test3/</code>.</p>
     
     </div>
   </div>
@@ -328,25 +328,9 @@
     </div>
   </div>
 </section>
-<section class="part" id="stereo">
-  <div class="wrap">
-    <div class="part-head reveal"><div class="part-num">05</div><div><div class="kicker">Stereo camera</div><h2>A two-camera distance experiment</h2></div></div>
-    <div class="reveal">
-    <div class="card">
-  <h3>Matching objects across two cameras <span class="small">StereoCamera/StereoCamera1.py</span></h3>
-  <ul class="clean" style="font-size: 14.5px; margin-top: 10px;">
-    <li><b>Detect:</b> torchvision Mask R-CNN (ResNet-50 FPN v2) finds objects in a left and a right image.</li>
-    <li><b>Match:</b> a cost built from box positions, sizes and classes is solved with the Hungarian algorithm (<code>scipy.optimize.linear_sum_assignment</code>) to pair each left detection with its right twin.</li>
-    <li><b>Measure:</b> the horizontal offset between each matched pair is turned into a distance and drawn on the image.</li>
-  </ul>
-  <p class="small" style="margin-top:10px">The script is adapted from example code and is not connected to the Arduino projects.</p>
-</div>
-    </div>
-  </div>
-</section>
 <section class="part" id="quickstart">
   <div class="wrap">
-    <div class="part-head reveal"><div class="part-num">06</div><div><div class="kicker">Run it</div><h2>Quick start</h2></div></div>
+    <div class="part-head reveal"><div class="part-num">05</div><div><div class="kicker">Run it</div><h2>Quick start</h2></div></div>
     <div class="reveal"><p class="lead">Clone the <a href="https://github.com/thippeswammy/EceProject">repository</a>. There is no single requirements file; each project imports OpenCV and <code>pyserial</code>, plus the detector library it uses.</p>
     <div class="grid3">
   <div>
@@ -381,7 +365,6 @@ python FireDetectionByColor.ino.py</code></pre>
       <tr><td><code>Arduino Uno/&lt;project&gt;/python/</code></td><td>PC-side vision scripts and <code>communication.py</code> serial helpers</td></tr>
       <tr><td><code>Arduino Uno/Resources/</code></td><td>Shared Haar cascade model and test videos</td></tr>
       <tr><td><code>Arduino Uno/FireTracking/assets/</code></td><td><code>FireModel.pt</code>, <code>yolov8-face.pt</code> and sample images</td></tr>
-      <tr><td><code>StereoCamera/</code></td><td><code>StereoCamera1.py</code>, a stereo matching experiment script adapted from example code (its comments point to course notes), with its input images</td></tr>
       <tr><td><code>Test1/</code>, <code>Test3/</code></td><td>Earlier fire-detection prototypes and model versions</td></tr>
     </tbody>
   </table>
@@ -391,7 +374,7 @@ python FireDetectionByColor.ino.py</code></pre>
 </section>
 <section class="part" id="related">
   <div class="wrap">
-    <div class="part-head reveal"><div class="part-num">07</div><div><div class="kicker">Related</div><h2>Related repositories &amp; pages</h2></div></div>
+    <div class="part-head reveal"><div class="part-num">06</div><div><div class="kicker">Related</div><h2>Related repositories &amp; pages</h2></div></div>
     <div class="card links-list reveal"><a href="https://github.com/thippeswammy/Arduino">Arduino (Arduino sketches and builds)<span>GitHub →</span></a><a href="https://thippeswammy.github.io/">Portfolio<span>thippeswammy.github.io →</span></a></div>
   </div>
 </section>

@@ -10,10 +10,7 @@ The main folder: the Python vision scripts and the Arduino sketches they talk to
 - **Serial Control**: Python sends commands to the Arduino over serial to move servos or switch LEDs.
 - **Documentation**: See the detailed [Arduino Uno README](./Arduino%20Uno/README.md).
 
-### 2. [Stereo Camera](./StereoCamera/)
-An experiment script adapted from example code, with its input images.
-
-### 3. Prototypes
+### 2. Prototypes
 - **[Test1](./Test1/)** & **[Test3](./Test3/)**: Experimental folders for trying models and script variations.
 
 ## Project Structure

@@ -4,39 +4,11 @@
   "updatedAt": "2026-12-12T17:17:48Z",
   "items": [
     {
-      "type": "video",
-      "src": "fire_tracking_demo_01.mp4",
-      "poster": "fire_tracking_demo_01.poster.webp",
-      "title": "Embedded Vision Fire Detection & Tracking Demo",
-      "width": 1280,
-      "height": 720,
-      "duration": 36.83,
-      "hasAudio": true
-    },
-    {
-      "type": "video",
-      "src": "fire_tracking_demo_02.mp4",
-      "poster": "fire_tracking_demo_02.poster.webp",
-      "title": "Real-Time Flame Tracking Test Sequence",
-      "width": 480,
-      "height": 270,
-      "duration": 15.85,
-      "hasAudio": false
-    },
-    {
       "type": "image",
       "src": "fire_tracking_frame_01.webp",
-      "title": "Fire Tracking Vision Pipeline Snapshot",
+      "title": "Fire test pictures loaded by FireByImages.py",
       "width": 640,
       "height": 480
-    },
-    {
-      "type": "image",
-      "src": "stereo_depth_calibration.webp",
-      "title": "Stereo Camera Depth Calibration \u2014 Disparity Triangulation (30 cm & 50 cm)",
-      "width": 1185,
-      "height": 871,
-      "fit": "contain"
     }
   ]
 }

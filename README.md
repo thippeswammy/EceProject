@@ -1,24 +1,20 @@
-# EceProject - Electronics & Computer Engineering Workspace
+# EceProject - Computer Vision Projects with Arduino
 
-A comprehensive collection of engineering projects spanning Computer Vision, Embedded Systems, and Robotics.
+Small Python computer vision projects that find something in a camera frame (a face, a flame, or a raised finger count) and send a short serial command to an Arduino Uno, which moves servos or switches LEDs.
 
 ## Major Components
 
 ### 1. [Arduino Uno](./Arduino%20Uno/)
-The primary workspace for Arduino-based Computer Vision projects.
-- **Computer Vision**: Face Tracking, Fire Tracking (YOLOv8), and Gesture Recognition.
-- **Hardware Control**: Real-time serial communication between Python and Arduino for motor and LED control.
+The main folder: the Python vision scripts and the Arduino sketches they talk to.
+- **Computer Vision**: Face Tracking, Fire Tracking (HSV and YOLOv8), and finger counting with MediaPipe.
+- **Serial Control**: Python sends commands to the Arduino over serial to move servos or switch LEDs.
 - **Documentation**: See the detailed [Arduino Uno README](./Arduino%20Uno/README.md).
 
 ### 2. [Stereo Camera](./StereoCamera/)
-Projects involving dual-camera setups for depth estimation and stereo vision processing.
+An experiment script adapted from example code, with its input images.
 
-### 3. [Embedded Platforms]
-- **[ESP8266](./ESP8266/)**: WiFi-enabled micro-controller projects and IoT prototypes.
-- **[Raspberry Pi](./Raspberrypi/)**: Linux-based single-board computer applications and high-level processing.
-
-### 4. [Prototype Labs]
-- **[Test1](./Test1/)** & **[Test3](./Test3/)**: Experimental folders for prototyping new models and testing script variations before integration.
+### 3. Prototypes
+- **[Test1](./Test1/)** & **[Test3](./Test3/)**: Experimental folders for trying models and script variations.
 
 ## Project Structure
-The workspace is organized to separate high-level software (Python) from low-level firmware (Arduino/C++), with shared resources centrally managed within the respective project suites.
+Python scripts (vision) and Arduino sketches (C++) are kept side by side in each project folder.
